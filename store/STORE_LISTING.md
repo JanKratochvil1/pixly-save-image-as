@@ -9,17 +9,15 @@ automatically, in all 8 languages.
 **Description** (English):
 
 ```
-Right-click any image on the web and save it as JPG, PNG, WebP or PDF.
+Right-click an image on any website and save it in the format you need.
 
-More and more websites serve images as WebP or AVIF, so the normal "Save image as…" gives you a file that email, Office, property portals and older apps often refuse. This extension adds one right-click menu that saves the image in the format you actually need, with a clean file name, in one step.
+Many websites now serve images as WebP, so the normal "Save image as…" often gives you a file that email, Office documents or older apps won't open. This extension adds one item to the right-click menu that converts the image and saves it with a clean file name, in one step.
 
-WHAT IT DOES
-• Right-click any image → Save image as JPG / PNG / WebP → pick JPG, PNG, WebP or PDF
-• JPG and PDF flatten transparent areas onto white; PNG and WebP keep transparency
-• Choose the quality (50–100%, default 92%) for JPG, WebP and PDF in Options
-• Save straight to Downloads or choose the folder each time
-• Works on WebP, AVIF, PNG, JPG, GIF (first frame), BMP and ICO images
-• Available in English, Spanish, Portuguese, German, French, Italian, Polish and Czech
+HOW IT WORKS
+• Right-click an image and choose "Save image as JPG / PNG / WebP", then pick the format (PDF is there too)
+• Set the quality in Options (default 92%)
+• Save straight to your Downloads folder, or choose where each time
+• JPG and PDF put transparent areas on a white background; PNG and WebP keep transparency
 
 PRIVATE BY DESIGN
 • Images are converted on your device. Nothing is uploaded.
@@ -28,9 +26,9 @@ PRIVATE BY DESIGN
 • Open source: https://github.com/JanKratochvil1/pixly-save-image-as
 
 OPTIONAL: EDIT IN PIXLY
-The menu also has "Edit this photo in Pixly", which opens the image in Pixly's AI photo tools (virtual staging, sky replacement, enhance, photo to video). You can hide it in Options.
+The menu also has "Edit this photo in Pixly", which opens the image in Pixly's AI photo tools. You can hide it in Options.
 
-Made by Pixly (https://pixly.app), the AI photo and video toolkit for real estate.
+Made by Pixly (https://pixly.app).
 ```
 
 **Category:** Productivity → Tools
@@ -43,6 +41,10 @@ Made by Pixly (https://pixly.app), the AI photo and video toolkit for real estat
 
 **Official URL / Homepage URL:** `https://pixly.app/tools/save-image-as-jpg-extension`
 **Support URL:** `https://github.com/JanKratochvil1/pixly-save-image-as/issues`
+
+> Rejected 28 Nov 2026 for "keyword spam" over a list of image formats in the
+> description ("Works on WebP, AVIF, PNG, JPG, GIF…"). Keep format and language
+> lists out of the description.
 
 ## Privacy tab
 
