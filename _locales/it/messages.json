@@ -1,0 +1,92 @@
+{
+  "extName": {
+    "message": "Salva immagine come JPG, PNG, WebP e PDF — Pixly"
+  },
+  "extShortName": {
+    "message": "Salva immagine come"
+  },
+  "extDescription": {
+    "message": "Clic destro su un'immagine per salvarla come JPG, PNG, WebP o PDF. Conversione sul tuo dispositivo. Nessun dato raccolto."
+  },
+  "actionTitle": {
+    "message": "Salva immagine come: clic destro su un'immagine"
+  },
+  "menuRoot": {
+    "message": "Salva immagine come JPG / PNG / WebP"
+  },
+  "menuPixly": {
+    "message": "Modifica questa foto in Pixly ↗"
+  },
+  "errAccess": {
+    "message": "L'accesso ai siti web non è stato consentito"
+  },
+  "errConvert": {
+    "message": "Impossibile convertire questa immagine"
+  },
+  "optionsTitle": {
+    "message": "Salva immagine come: opzioni"
+  },
+  "optQuality": {
+    "message": "Qualità"
+  },
+  "optQualityHint": {
+    "message": "JPG, WebP e PDF. Più alta = più nitida, file più grande."
+  },
+  "optSaveAs": {
+    "message": "Chiedi dove salvare ogni file"
+  },
+  "optSaveAsHint": {
+    "message": "Disattivato = direttamente nella cartella Download."
+  },
+  "optPixly": {
+    "message": "Mostra «Modifica questa foto in Pixly»"
+  },
+  "optPixlyHint": {
+    "message": "Apre l'immagine negli strumenti foto IA di Pixly."
+  },
+  "optSaved": {
+    "message": "Salvato"
+  },
+  "permHeading": {
+    "message": "Autorizzazione una tantum"
+  },
+  "permBody": {
+    "message": "Per leggere le immagini su cui fai clic destro, Chrome deve poter accedere ai siti web. Le immagini vengono convertite sul tuo dispositivo e non vengono inviate da nessuna parte. Puoi revocare l'accesso in qualsiasi momento."
+  },
+  "permAllow": {
+    "message": "Consenti"
+  },
+  "popupTitle": {
+    "message": "Salva immagine come"
+  },
+  "popupHowTo": {
+    "message": "Fai clic destro su un'immagine e scegli «Salva immagine come JPG / PNG / WebP»."
+  },
+  "popupPrivacy": {
+    "message": "Conversione sul tuo dispositivo. Nulla viene raccolto o inviato."
+  },
+  "popupAccessOff": {
+    "message": "Consenti una volta l'accesso ai siti web per leggere le immagini."
+  },
+  "popupFreeTools": {
+    "message": "Strumenti Pixly gratuiti"
+  },
+  "toolHeic": {
+    "message": "Da HEIC a JPG"
+  },
+  "toolCompress": {
+    "message": "Compressore di immagini"
+  },
+  "toolBackground": {
+    "message": "Rimuovi sfondo"
+  },
+  "toolStraighten": {
+    "message": "Raddrizza foto"
+  },
+  "popupOptions": {
+    "message": "Opzioni"
+  },
+  "popupOpenSource": {
+    "message": "Open source"
+  }
+}

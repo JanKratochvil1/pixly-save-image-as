@@ -1,0 +1,43 @@
+{
+  "manifest_version": 3,
+  "name": "__MSG_extName__",
+  "short_name": "__MSG_extShortName__",
+  "version": "1.0.0",
+  "description": "__MSG_extDescription__",
+  "homepage_url": "https://pixly.app",
+  "icons": {
+    "16": "icons/icon-16.png",
+    "32": "icons/icon-32.png",
+    "48": "icons/icon-48.png",
+    "128": "icons/icon-128.png"
+  },
+  "action": {
+    "default_title": "__MSG_actionTitle__",
+    "default_popup": "src/popup.html"
+  },
+  "background": {
+    "service_worker": "src/background.js",
+    "type": "module"
+  },
+  "permissions": [
+    "contextMenus",
+    "downloads",
+    "storage"
+  ],
+  "optional_host_permissions": [
+    "https://*/*",
+    "http://*/*"
+  ],
+  "minimum_chrome_version": "116",
+  "options_ui": {
+    "page": "src/options.html",
+    "open_in_tab": false
+  },
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAvOmJISZjmwteWKxkIgKUEVeeT4BG5arhNpVH0SshEnC5cpW233RNUGwBzGnlgpB/B0Rx4ehcmr/9t8yR+y+o4UjHbeOwYSJaXL6/cgs9J/KFNFFxYgCItLR/Mty3vl6K0ioyaGK53HNge2GL4YRFkd5It5aGPxG0zDbzVxCcGBd6xEpfIRk4FCxkhJeF9kc424790KUzVLe0ddvet08UX1XCCqHKgnkhzjko3DDhZ6cB/I19xoj1Oo3qNt6HK/rYw8tufuznO+R7+uX0a7Sl74F9G8O+YhvpU7o+5EB4rd6jlONfDx4U4Uk1IPempa10nN6wTMDoM4dqeVPHYgeuqwIDAQAB",
+  "externally_connectable": {
+    "matches": [
+      "https://pixly.app/*"
+    ]
+  },
+  "default_locale": "en"
+}

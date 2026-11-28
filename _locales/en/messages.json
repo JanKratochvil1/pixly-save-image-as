@@ -1,0 +1,92 @@
+{
+  "extName": {
+    "message": "Save Image As JPG, PNG, WebP & PDF — Pixly"
+  },
+  "extShortName": {
+    "message": "Save Image As"
+  },
+  "extDescription": {
+    "message": "Right-click any image to save it as JPG, PNG, WebP or PDF. Converted on your device. Collects nothing."
+  },
+  "actionTitle": {
+    "message": "Save Image As: right-click any image"
+  },
+  "menuRoot": {
+    "message": "Save image as JPG / PNG / WebP"
+  },
+  "menuPixly": {
+    "message": "Edit this photo in Pixly ↗"
+  },
+  "errAccess": {
+    "message": "Access to websites was not allowed"
+  },
+  "errConvert": {
+    "message": "Couldn't convert this image"
+  },
+  "optionsTitle": {
+    "message": "Save Image As: options"
+  },
+  "optQuality": {
+    "message": "Quality"
+  },
+  "optQualityHint": {
+    "message": "JPG, WebP and PDF. Higher = sharper, bigger file."
+  },
+  "optSaveAs": {
+    "message": "Ask where to save each file"
+  },
+  "optSaveAsHint": {
+    "message": "Off = straight to your Downloads folder."
+  },
+  "optPixly": {
+    "message": "Show \"Edit this photo in Pixly\""
+  },
+  "optPixlyHint": {
+    "message": "Opens the image in Pixly's AI photo tools."
+  },
+  "optSaved": {
+    "message": "Saved"
+  },
+  "permHeading": {
+    "message": "One-time permission"
+  },
+  "permBody": {
+    "message": "To read the images you right-click, Chrome needs you to allow access to websites. Images are converted on your device and nothing is sent anywhere. You can revoke this at any time."
+  },
+  "permAllow": {
+    "message": "Allow"
+  },
+  "popupTitle": {
+    "message": "Save Image As"
+  },
+  "popupHowTo": {
+    "message": "Right-click any image and choose \"Save image as JPG / PNG / WebP\"."
+  },
+  "popupPrivacy": {
+    "message": "Converted on your device. Nothing is collected or sent."
+  },
+  "popupAccessOff": {
+    "message": "Allow website access once so images can be read."
+  },
+  "popupFreeTools": {
+    "message": "Free Pixly tools"
+  },
+  "toolHeic": {
+    "message": "HEIC to JPG"
+  },
+  "toolCompress": {
+    "message": "Image compressor"
+  },
+  "toolBackground": {
+    "message": "Background remover"
+  },
+  "toolStraighten": {
+    "message": "Straighten photo"
+  },
+  "popupOptions": {
+    "message": "Options"
+  },
+  "popupOpenSource": {
+    "message": "Open source"
+  }
+}

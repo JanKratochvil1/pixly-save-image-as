@@ -1,0 +1,92 @@
+{
+  "extName": {
+    "message": "Uložit obrázek jako JPG, PNG, WebP a PDF — Pixly"
+  },
+  "extShortName": {
+    "message": "Uložit obrázek jako"
+  },
+  "extDescription": {
+    "message": "Klikněte pravým tlačítkem na obrázek a uložte ho jako JPG, PNG, WebP nebo PDF. Převod ve vašem zařízení. Nic nesbíráme."
+  },
+  "actionTitle": {
+    "message": "Uložit obrázek jako: klikněte pravým tlačítkem na obrázek"
+  },
+  "menuRoot": {
+    "message": "Uložit obrázek jako JPG / PNG / WebP"
+  },
+  "menuPixly": {
+    "message": "Upravit fotku v Pixly ↗"
+  },
+  "errAccess": {
+    "message": "Přístup k webům nebyl povolen"
+  },
+  "errConvert": {
+    "message": "Obrázek se nepodařilo převést"
+  },
+  "optionsTitle": {
+    "message": "Uložit obrázek jako: nastavení"
+  },
+  "optQuality": {
+    "message": "Kvalita"
+  },
+  "optQualityHint": {
+    "message": "JPG, WebP a PDF. Vyšší = ostřejší, větší soubor."
+  },
+  "optSaveAs": {
+    "message": "Ptát se, kam uložit každý soubor"
+  },
+  "optSaveAsHint": {
+    "message": "Vypnuto = rovnou do složky Stažené soubory."
+  },
+  "optPixly": {
+    "message": "Zobrazit „Upravit fotku v Pixly“"
+  },
+  "optPixlyHint": {
+    "message": "Otevře obrázek v AI nástrojích Pixly."
+  },
+  "optSaved": {
+    "message": "Uloženo"
+  },
+  "permHeading": {
+    "message": "Jednorázové povolení"
+  },
+  "permBody": {
+    "message": "Aby šlo číst obrázky, na které kliknete pravým tlačítkem, musíte v Chromu povolit přístup k webům. Obrázky se převádějí ve vašem zařízení a nikam se neposílají. Povolení můžete kdykoli odebrat."
+  },
+  "permAllow": {
+    "message": "Povolit"
+  },
+  "popupTitle": {
+    "message": "Uložit obrázek jako"
+  },
+  "popupHowTo": {
+    "message": "Klikněte pravým tlačítkem na obrázek a zvolte „Uložit obrázek jako JPG / PNG / WebP“."
+  },
+  "popupPrivacy": {
+    "message": "Převod ve vašem zařízení. Nic nesbíráme ani neodesíláme."
+  },
+  "popupAccessOff": {
+    "message": "Jednou povolte přístup k webům, aby šlo obrázky číst."
+  },
+  "popupFreeTools": {
+    "message": "Nástroje Pixly zdarma"
+  },
+  "toolHeic": {
+    "message": "HEIC na JPG"
+  },
+  "toolCompress": {
+    "message": "Komprese obrázků"
+  },
+  "toolBackground": {
+    "message": "Odstranění pozadí"
+  },
+  "toolStraighten": {
+    "message": "Narovnání fotky"
+  },
+  "popupOptions": {
+    "message": "Nastavení"
+  },
+  "popupOpenSource": {
+    "message": "Open source"
+  }
+}

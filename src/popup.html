@@ -1,0 +1,55 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+  :root { color-scheme: light dark; --fg: #1f1f1f; --muted: #5f6368; --line: #dadce0; --bg: #fff; --accent: #1a73e8; --chip: #f1f3f4; }
+  @media (prefers-color-scheme: dark) { :root { --fg: #e8eaed; --muted: #9aa0a6; --line: #3c4043; --bg: #202124; --accent: #8ab4f8; --chip: #303134; } }
+  body { font: 13px/1.45 system-ui, sans-serif; color: var(--fg); background: var(--bg); margin: 0; width: 320px; }
+  header { display: flex; align-items: center; gap: 10px; padding: 14px 16px 10px; }
+  header img { width: 28px; height: 28px; border-radius: 6px; }
+  h1 { font-size: 14px; margin: 0; }
+  section { padding: 10px 16px; border-top: 1px solid var(--line); }
+  p { margin: 0; }
+  .muted { color: var(--muted); }
+  .how { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 6px; }
+  .how span { background: var(--chip); border-radius: 6px; padding: 2px 8px; }
+  .access { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+  button { font: inherit; padding: 6px 12px; border-radius: 8px; border: 0; background: var(--accent); color: var(--bg); cursor: pointer; white-space: nowrap; }
+  h2 { font-size: 11px; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); margin: 0 0 6px; font-weight: 600; }
+  ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 4px 12px; }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  footer { display: flex; justify-content: space-between; padding: 10px 16px 14px; border-top: 1px solid var(--line); font-size: 12px; }
+</style>
+</head>
+<body>
+  <header>
+    <img src="../icons/icon-48.png" alt="">
+    <h1 data-i18n="popupTitle"></h1>
+  </header>
+  <section>
+    <p data-i18n="popupHowTo"></p>
+    <div class="how"><span>JPG</span><span>PNG</span><span>WebP</span><span>PDF</span></div>
+    <p class="muted" style="margin-top:8px" data-i18n="popupPrivacy"></p>
+  </section>
+  <section class="access" id="accessRow" hidden>
+    <p data-i18n="popupAccessOff"></p>
+    <button id="allow" data-i18n="permAllow"></button>
+  </section>
+  <section>
+    <h2 data-i18n="popupFreeTools"></h2>
+    <ul>
+      <li><a data-tool="/tools/heic-to-jpg" data-i18n="toolHeic"></a></li>
+      <li><a data-tool="/tools/image-compressor" data-i18n="toolCompress"></a></li>
+      <li><a data-tool="/tools/background-remover" data-i18n="toolBackground"></a></li>
+      <li><a data-tool="/tools/straighten-photo" data-i18n="toolStraighten"></a></li>
+    </ul>
+  </section>
+  <footer>
+    <a href="#" id="options" data-i18n="popupOptions"></a>
+    <a href="https://github.com/JanKratochvil1/pixly-save-image-as" target="_blank" data-i18n="popupOpenSource"></a>
+  </footer>
+  <script src="popup.js" type="module"></script>
+</body>
+</html>

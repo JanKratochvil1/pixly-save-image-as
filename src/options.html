@@ -1,0 +1,35 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title data-i18n="optionsTitle"></title>
+<style>
+  :root { color-scheme: light dark; --fg: #1f1f1f; --muted: #5f6368; --line: #dadce0; --bg: #fff; --accent: #1a73e8; }
+  @media (prefers-color-scheme: dark) { :root { --fg: #e8eaed; --muted: #9aa0a6; --line: #3c4043; --bg: #202124; --accent: #8ab4f8; } }
+  body { font: 14px/1.5 system-ui, sans-serif; color: var(--fg); background: var(--bg); margin: 0; padding: 16px 20px; min-width: 360px; }
+  .row { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 12px 0; border-bottom: 1px solid var(--line); }
+  .row:last-of-type { border-bottom: 0; }
+  .label small { display: block; color: var(--muted); }
+  input[type=range] { width: 160px; accent-color: var(--accent); }
+  input[type=checkbox] { width: 18px; height: 18px; accent-color: var(--accent); }
+  output { display: inline-block; width: 3.5em; text-align: right; font-variant-numeric: tabular-nums; }
+  .saved { color: var(--muted); font-size: 12px; height: 16px; margin-top: 8px; }
+</style>
+</head>
+<body>
+  <div class="row">
+    <label class="label" for="quality"><span data-i18n="optQuality"></span><small data-i18n="optQualityHint"></small></label>
+    <span><input id="quality" type="range" min="50" max="100" step="1"> <output id="qualityOut"></output></span>
+  </div>
+  <div class="row">
+    <label class="label" for="saveAs"><span data-i18n="optSaveAs"></span><small data-i18n="optSaveAsHint"></small></label>
+    <input id="saveAs" type="checkbox">
+  </div>
+  <div class="row">
+    <label class="label" for="showPixly"><span data-i18n="optPixly"></span><small data-i18n="optPixlyHint"></small></label>
+    <input id="showPixly" type="checkbox">
+  </div>
+  <div class="saved" id="saved" aria-live="polite"></div>
+  <script src="options.js" type="module"></script>
+</body>
+</html>

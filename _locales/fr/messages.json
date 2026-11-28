@@ -1,0 +1,92 @@
+{
+  "extName": {
+    "message": "Enregistrer l'image en JPG, PNG, WebP et PDF — Pixly"
+  },
+  "extShortName": {
+    "message": "Enregistrer l'image"
+  },
+  "extDescription": {
+    "message": "Clic droit sur une image pour l'enregistrer en JPG, PNG, WebP ou PDF. Conversion sur votre appareil. Aucune collecte."
+  },
+  "actionTitle": {
+    "message": "Enregistrer l'image : clic droit sur une image"
+  },
+  "menuRoot": {
+    "message": "Enregistrer l'image en JPG / PNG / WebP"
+  },
+  "menuPixly": {
+    "message": "Modifier cette photo dans Pixly ↗"
+  },
+  "errAccess": {
+    "message": "L'accès aux sites web n'a pas été autorisé"
+  },
+  "errConvert": {
+    "message": "Impossible de convertir cette image"
+  },
+  "optionsTitle": {
+    "message": "Enregistrer l'image : options"
+  },
+  "optQuality": {
+    "message": "Qualité"
+  },
+  "optQualityHint": {
+    "message": "JPG, WebP et PDF. Plus élevée = plus nette, fichier plus lourd."
+  },
+  "optSaveAs": {
+    "message": "Demander où enregistrer chaque fichier"
+  },
+  "optSaveAsHint": {
+    "message": "Désactivé = directement dans Téléchargements."
+  },
+  "optPixly": {
+    "message": "Afficher « Modifier cette photo dans Pixly »"
+  },
+  "optPixlyHint": {
+    "message": "Ouvre l'image dans les outils photo IA de Pixly."
+  },
+  "optSaved": {
+    "message": "Enregistré"
+  },
+  "permHeading": {
+    "message": "Autorisation unique"
+  },
+  "permBody": {
+    "message": "Pour lire les images sur lesquelles vous faites un clic droit, Chrome doit être autorisé à accéder aux sites web. Les images sont converties sur votre appareil et ne sont envoyées nulle part. Vous pouvez révoquer cet accès à tout moment."
+  },
+  "permAllow": {
+    "message": "Autoriser"
+  },
+  "popupTitle": {
+    "message": "Enregistrer l'image"
+  },
+  "popupHowTo": {
+    "message": "Faites un clic droit sur une image et choisissez « Enregistrer l'image en JPG / PNG / WebP »."
+  },
+  "popupPrivacy": {
+    "message": "Conversion sur votre appareil. Rien n'est collecté ni envoyé."
+  },
+  "popupAccessOff": {
+    "message": "Autorisez une fois l'accès aux sites web pour lire les images."
+  },
+  "popupFreeTools": {
+    "message": "Outils Pixly gratuits"
+  },
+  "toolHeic": {
+    "message": "HEIC en JPG"
+  },
+  "toolCompress": {
+    "message": "Compresseur d'images"
+  },
+  "toolBackground": {
+    "message": "Supprimer l'arrière-plan"
+  },
+  "toolStraighten": {
+    "message": "Redresser une photo"
+  },
+  "popupOptions": {
+    "message": "Options"
+  },
+  "popupOpenSource": {
+    "message": "Open source"
+  }
+}

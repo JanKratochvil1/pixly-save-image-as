@@ -1,0 +1,92 @@
+{
+  "extName": {
+    "message": "Zapisz obraz jako JPG, PNG, WebP i PDF — Pixly"
+  },
+  "extShortName": {
+    "message": "Zapisz obraz jako"
+  },
+  "extDescription": {
+    "message": "Kliknij prawym przyciskiem obraz i zapisz go jako JPG, PNG, WebP lub PDF. Konwersja na Twoim urządzeniu. Nic nie zbieramy."
+  },
+  "actionTitle": {
+    "message": "Zapisz obraz jako: kliknij obraz prawym przyciskiem"
+  },
+  "menuRoot": {
+    "message": "Zapisz obraz jako JPG / PNG / WebP"
+  },
+  "menuPixly": {
+    "message": "Edytuj to zdjęcie w Pixly ↗"
+  },
+  "errAccess": {
+    "message": "Nie zezwolono na dostęp do stron"
+  },
+  "errConvert": {
+    "message": "Nie udało się przekonwertować obrazu"
+  },
+  "optionsTitle": {
+    "message": "Zapisz obraz jako: opcje"
+  },
+  "optQuality": {
+    "message": "Jakość"
+  },
+  "optQualityHint": {
+    "message": "JPG, WebP i PDF. Wyższa = ostrzej, większy plik."
+  },
+  "optSaveAs": {
+    "message": "Pytaj, gdzie zapisać każdy plik"
+  },
+  "optSaveAsHint": {
+    "message": "Wyłączone = prosto do folderu Pobrane."
+  },
+  "optPixly": {
+    "message": "Pokaż „Edytuj to zdjęcie w Pixly”"
+  },
+  "optPixlyHint": {
+    "message": "Otwiera obraz w narzędziach AI Pixly."
+  },
+  "optSaved": {
+    "message": "Zapisano"
+  },
+  "permHeading": {
+    "message": "Jednorazowe pozwolenie"
+  },
+  "permBody": {
+    "message": "Aby odczytać obrazy klikane prawym przyciskiem, Chrome potrzebuje dostępu do stron. Obrazy są konwertowane na Twoim urządzeniu i nigdzie nie są wysyłane. Możesz to w każdej chwili cofnąć."
+  },
+  "permAllow": {
+    "message": "Zezwól"
+  },
+  "popupTitle": {
+    "message": "Zapisz obraz jako"
+  },
+  "popupHowTo": {
+    "message": "Kliknij obraz prawym przyciskiem i wybierz „Zapisz obraz jako JPG / PNG / WebP”."
+  },
+  "popupPrivacy": {
+    "message": "Konwersja na Twoim urządzeniu. Nic nie jest zbierane ani wysyłane."
+  },
+  "popupAccessOff": {
+    "message": "Zezwól raz na dostęp do stron, aby można było odczytać obrazy."
+  },
+  "popupFreeTools": {
+    "message": "Darmowe narzędzia Pixly"
+  },
+  "toolHeic": {
+    "message": "HEIC na JPG"
+  },
+  "toolCompress": {
+    "message": "Kompresja obrazów"
+  },
+  "toolBackground": {
+    "message": "Usuwanie tła"
+  },
+  "toolStraighten": {
+    "message": "Prostowanie zdjęcia"
+  },
+  "popupOptions": {
+    "message": "Opcje"
+  },
+  "popupOpenSource": {
+    "message": "Open source"
+  }
+}
