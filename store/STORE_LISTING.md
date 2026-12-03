@@ -1,6 +1,6 @@
 # Chrome Web Store listing: what to paste where
 
-Upload `dist/pixly-save-image-as-1.0.0.zip` (built by `scripts/zip.sh`), then fill
+Upload `dist/pixly-save-image-as-1.0.1.zip` (built by `scripts/zip.sh`), then fill
 in the tabs below. The name and the short summary come from `_locales/*/messages.json`
 automatically, in all 8 languages.
 
@@ -45,6 +45,10 @@ Made by Pixly (https://pixly.app).
 > Rejected 28 Nov 2026 for "keyword spam" over a list of image formats in the
 > description ("Works on WebP, AVIF, PNG, JPG, GIF…"). Keep format and language
 > lists out of the description.
+>
+> Rejected 30 Nov 2026 ("Red Nickel": promotional words in media) because the
+> screenshots said "Free · open source" and the popup heading "Free Pixly tools".
+> Keep "free", "new", "#1", "premium", "recommended" out of images and text.
 
 ## Privacy tab
 
